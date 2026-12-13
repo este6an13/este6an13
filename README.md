@@ -46,7 +46,7 @@ Picked from my [grimoire](https://este6an13.github.io/grimoire/). Each one is ma
 
 | Project | What it is | Craft |
 | --- | --- | :---: |
-| 🚊 [**tm**](https://github.com/este6an13/tm) · [osltm](https://github.com/este6an13/osltm) | Stochastic modelling for TransMilenio: a sandbox for exploring ideas, and a handwritten codebase for reproducible results | ✍️ |
+| 🚊 [**tm**](https://github.com/este6an13/tm) · [osltm](https://github.com/este6an13/osltm) | Stochastic modelling for TransMilenio: a sandbox for exploring ideas, and a deliberate, reviewed codebase for reproducible results | ✍️ 👾 |
 | 🖋️ [**manuscript**](https://github.com/este6an13/manuscript) | A notebook of algorithms across CS, math and statistics, written from first principles | ✍️ |
 | 🧪 [**llm-code-refinery**](https://github.com/este6an13/llm-code-refinery) | Experimental design for evaluating multi-agent LLM code generation using verifiable rewards | 💬 |
 | 💳 [**checks-ocr**](https://github.com/este6an13/checks-ocr) | Pulls data from printed and handwritten bank checks with OCR + RAG, reporting confidence levels | ✍️ 💬 |
